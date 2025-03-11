@@ -1,5 +1,5 @@
 
-blynk 5W75onc55EkMGwsfP1aKYUxjHb56n8C9
+ **blynk 5W75onc55EkMGwsfP1aKYUxjHb56n8C9**อาจจะเปลี่ยน
 ip 10.119.109.146
 
 influxdb
